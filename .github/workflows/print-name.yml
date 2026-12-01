@@ -1,0 +1,14 @@
+name: print-namt
+
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  print-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print confirmed
+        run: echo "GitHub workflow print-name executed successfully."
